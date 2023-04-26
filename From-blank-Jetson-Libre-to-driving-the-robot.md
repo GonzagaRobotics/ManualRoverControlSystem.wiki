@@ -1,8 +1,9 @@
 # Instructions for Jetson
 1. Use a personal PC with `Ubuntu 18` as its host OS or with a VM
 2. Download [nvidia sdk manager](https://developer.nvidia.com/sdk-manager) to this personal PC
-3. Flash the Jetson with the `nvidia sdk manager`
-4. Register the Jetson with `iot.gonzaga.edu`
+3. Modify the software to be flashed to the Jetson to add support for the carrier board using [these instructions](https://connecttech.com/resource-center/kdb373/)
+4. Flash the Jetson with the `nvidia sdk manager`
+5. Register the Jetson with `iot.gonzaga.edu`
 
 # Instructions for Libre
 1. From [Libre Distro Server](https://distro.libre.computer/ci/ubuntu/22.04/) download [ubuntu-22.04.1-preinstalled-desktop-arm64+aml-s905x-cc.img.xz](https://distro.libre.computer/ci/ubuntu/22.04/ubuntu-22.04.1-preinstalled-desktop-arm64%2Baml-s905x-cc.img.xz)
